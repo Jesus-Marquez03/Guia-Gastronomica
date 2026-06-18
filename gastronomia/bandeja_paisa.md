@@ -14,3 +14,12 @@ La bandeja paisa es una preparación tradicional de la región antioqueña de Co
 - Plátano maduro
 - Arepa
 - Aguacate
+
+## Preparación general
+
+1. Cocinar los frijoles.
+2. Preparar el arroz.
+3. Cocinar la carne.
+4. Freír el chicharrón.
+5. Freír el huevo.
+6. Servir todos los ingredientes.
