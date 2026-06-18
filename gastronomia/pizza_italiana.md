@@ -15,3 +15,11 @@ Preparación horneada originaria de Italia.
 1. Preparar la masa.
 2. Agregar ingredientes.
 3. Hornear.
+
+## Importancia cultural
+
+Es una de las comidas más populares del mundo.
+
+## Recomendaciones
+
+- Consumir caliente.
