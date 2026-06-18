@@ -10,3 +10,9 @@ Bebida tradicional de la India preparada con té, leche y especias.
 - Leche
 - Canela
 - Cardamomo
+
+## Preparación general
+
+1. Hervir agua.
+2. Agregar especias.
+3. Añadir té y leche.
