@@ -15,3 +15,11 @@ Preparación tradicional de México servida en tortillas.
 1. Preparar relleno.
 2. Calentar tortillas.
 3. Servir.
+
+## Importancia cultural
+
+Representan una de las comidas más emblemáticas de México.
+
+## Recomendaciones
+
+- Consumir recién preparados.
