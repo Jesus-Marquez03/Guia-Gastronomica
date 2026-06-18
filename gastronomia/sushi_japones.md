@@ -15,3 +15,11 @@ Preparación japonesa basada en arroz sazonado.
 1. Cocinar arroz.
 2. Preparar rellenos.
 3. Enrollar.
+
+## Importancia cultural
+
+Forma parte de la gastronomía japonesa.
+
+## Recomendaciones
+
+- Consumir fresco.
