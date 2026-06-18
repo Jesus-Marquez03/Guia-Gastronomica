@@ -9,3 +9,9 @@ Plato de arroz originario de Valencia, España.
 - Arroz
 - Mariscos
 - Verduras
+
+## Preparación general
+
+1. Cocinar ingredientes.
+2. Añadir arroz.
+3. Finalizar cocción.
