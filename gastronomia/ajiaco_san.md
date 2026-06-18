@@ -12,3 +12,10 @@ Sopa tradicional de Bogotá y del altiplano cundiboyacense.
 - Papa sabanera
 - Mazorca
 - Guascas
+
+## Preparación general
+
+1. Cocinar el pollo.
+2. Agregar las papas.
+3. Añadir las guascas.
+4. Cocinar hasta espesar.
