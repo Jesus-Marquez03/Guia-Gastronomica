@@ -23,3 +23,13 @@ La bandeja paisa es una preparación tradicional de la región antioqueña de Co
 4. Freír el chicharrón.
 5. Freír el huevo.
 6. Servir todos los ingredientes.
+
+## Importancia cultural
+
+Es uno de los platos más representativos de Colombia y de la región antioqueña.
+
+## Recomendaciones
+
+- Consumir recién preparado.
+- Servir caliente.
+- Ajustar las porciones según el consumidor.
