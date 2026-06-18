@@ -14,3 +14,11 @@ Bebida tradicional preparada con panela.
 1. Hervir agua.
 2. Disolver la panela.
 3. Servir.
+
+## Importancia cultural
+
+Bebida tradicional en muchas regiones colombianas.
+
+## Recomendaciones
+
+- Consumir fría o caliente.
