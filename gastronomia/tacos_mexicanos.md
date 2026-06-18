@@ -9,3 +9,9 @@ Preparación tradicional de México servida en tortillas.
 - Tortillas
 - Carne
 - Verduras
+
+## Preparación general
+
+1. Preparar relleno.
+2. Calentar tortillas.
+3. Servir.
