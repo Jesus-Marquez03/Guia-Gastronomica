@@ -15,3 +15,11 @@ Plato de arroz originario de Valencia, España.
 1. Cocinar ingredientes.
 2. Añadir arroz.
 3. Finalizar cocción.
+
+## Importancia cultural
+
+Es un referente gastronómico español.
+
+## Recomendaciones
+
+- Servir caliente.
