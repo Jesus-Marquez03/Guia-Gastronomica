@@ -15,3 +15,12 @@ Preparación elaborada con maíz presente en diversas regiones colombianas.
 1. Mezclar ingredientes.
 2. Formar discos.
 3. Cocinar en plancha.
+
+## Importancia cultural
+
+Es uno de los alimentos más consumidos en Colombia.
+
+## Recomendaciones
+
+- Consumir caliente.
+- Puede acompañarse con queso.
