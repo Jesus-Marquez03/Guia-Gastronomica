@@ -9,3 +9,9 @@ Preparación elaborada con maíz presente en diversas regiones colombianas.
 - Harina de maíz
 - Agua
 - Sal
+
+## Preparación general
+
+1. Mezclar ingredientes.
+2. Formar discos.
+3. Cocinar en plancha.
