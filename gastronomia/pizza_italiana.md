@@ -9,3 +9,9 @@ Preparación horneada originaria de Italia.
 - Masa
 - Salsa de tomate
 - Queso
+
+## Preparación general
+
+1. Preparar la masa.
+2. Agregar ingredientes.
+3. Hornear.
